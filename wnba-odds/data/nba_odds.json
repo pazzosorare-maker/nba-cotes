@@ -1,116 +1,270 @@
 {
-  "scrapedAt": "2026-12-02T07:00:51.088867+00:00",
+  "scrapedAt": "2026-12-03T11:42:27.744611+00:00",
   "source": "https://www.winamax.fr/paris-sportifs/sports/2/15/177",
   "matches": [
     {
-      "matchId": 73719828,
+      "matchId": 73719848,
       "status": "PREMATCH",
-      "matchStart": 1796256900,
-      "team1": "Detroit Pistons",
-      "team2": "Memphis Grizzlies",
-      "odd1": 1.27,
-      "odd2": 2.7,
-      "playerTotalPRA": []
+      "matchStart": 1796345100,
+      "team1": "Miami Heat",
+      "team2": "Washington Wizards",
+      "odd1": 1.18,
+      "odd2": 4.2,
+      "playerTotalPRA": [
+        {
+          "player": "Giannis Antetokounmpo",
+          "team": 1,
+          "line": 47.5,
+          "overOdd": 1.64,
+          "underOdd": 1.82
+        },
+        {
+          "player": "Bam Adebayo",
+          "team": 1,
+          "line": 32.5,
+          "overOdd": 1.64,
+          "underOdd": 1.82
+        },
+        {
+          "player": "Davion Mitchell",
+          "team": 1,
+          "line": 24.5,
+          "overOdd": 1.66,
+          "underOdd": 1.8
+        },
+        {
+          "player": "Pelle Larsson",
+          "team": 1,
+          "line": 17.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Klay Thompson",
+          "team": 1,
+          "line": 17.5,
+          "overOdd": 1.62,
+          "underOdd": 1.84
+        },
+        {
+          "player": "Anthony Davis",
+          "team": 2,
+          "line": 33.5,
+          "overOdd": 1.58,
+          "underOdd": 1.86
+        },
+        {
+          "player": "Trae Young",
+          "team": 2,
+          "line": 27.5,
+          "overOdd": 1.72,
+          "underOdd": 1.72
+        },
+        {
+          "player": "AJ Dybantsa",
+          "team": 2,
+          "line": 26.5,
+          "overOdd": 1.7,
+          "underOdd": 1.74
+        },
+        {
+          "player": "Kyshawn George",
+          "team": 2,
+          "line": 23.5,
+          "overOdd": 1.58,
+          "underOdd": 1.9
+        }
+      ]
     },
     {
-      "matchId": 73719830,
+      "matchId": 73719850,
       "status": "PREMATCH",
-      "matchStart": 1796256900,
-      "team1": "Philadelphia 76ers",
-      "team2": "Denver Nuggets",
-      "odd1": 2.45,
-      "odd2": 1.34,
-      "playerTotalPRA": []
+      "matchStart": 1796346900,
+      "team1": "Chicago Bulls",
+      "team2": "Cleveland Cavaliers",
+      "odd1": 2.2,
+      "odd2": 1.58,
+      "playerTotalPRA": [
+        {
+          "player": "Josh Giddey",
+          "team": 1,
+          "line": 29.5,
+          "overOdd": 1.52,
+          "underOdd": 1.98
+        },
+        {
+          "player": "Matas Buzelis",
+          "team": 1,
+          "line": 26.5,
+          "overOdd": 1.58,
+          "underOdd": 1.9
+        },
+        {
+          "player": "Jalen Smith",
+          "team": 1,
+          "line": 26.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Tre Jones",
+          "team": 1,
+          "line": 20.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Buddy Hield",
+          "team": 1,
+          "line": 19.5,
+          "overOdd": 1.68,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Nicolas Claxton",
+          "team": 1,
+          "line": 13.5,
+          "overOdd": 1.58,
+          "underOdd": 1.86
+        },
+        {
+          "player": "Isaac Okoro",
+          "team": 1,
+          "line": 13.5,
+          "overOdd": 1.52,
+          "underOdd": 1.98
+        },
+        {
+          "player": "Donovan Mitchell",
+          "team": 2,
+          "line": 37.5,
+          "overOdd": 1.68,
+          "underOdd": 1.78
+        },
+        {
+          "player": "James Harden",
+          "team": 2,
+          "line": 32.5,
+          "overOdd": 1.64,
+          "underOdd": 1.82
+        },
+        {
+          "player": "Jarrett Allen",
+          "team": 2,
+          "line": 27.5,
+          "overOdd": 1.66,
+          "underOdd": 1.8
+        },
+        {
+          "player": "Peyton Watson",
+          "team": 2,
+          "line": 18.5,
+          "overOdd": 1.62,
+          "underOdd": 1.84
+        },
+        {
+          "player": "Jaylon Tyson",
+          "team": 2,
+          "line": 16.5,
+          "overOdd": 1.6,
+          "underOdd": 1.86
+        },
+        {
+          "player": "Meleek Thomas",
+          "team": 2,
+          "line": 14.5,
+          "overOdd": 1.6,
+          "underOdd": 1.86
+        },
+        {
+          "player": "Sam Merrill",
+          "team": 2,
+          "line": 13.5,
+          "overOdd": 1.66,
+          "underOdd": 1.8
+        }
+      ]
     },
     {
-      "matchId": 73719832,
+      "matchId": 73719854,
       "status": "PREMATCH",
-      "matchStart": 1796258700,
-      "team1": "Boston Celtics",
-      "team2": "Charlotte Hornets",
-      "odd1": 1.11,
-      "odd2": 3.9,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719834,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "Dallas Mavericks",
-      "team2": "Orlando Magic",
-      "odd1": 1.66,
-      "odd2": 1.8,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719836,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "Milwaukee Bucks",
-      "team2": "New York Knicks",
-      "odd1": 2.95,
-      "odd2": 1.23,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719838,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "New Orleans Pelicans",
-      "team2": "Los Angeles Lakers",
-      "odd1": 3.2,
-      "odd2": 1.18,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719840,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "Oklahoma City Thunder",
-      "team2": "Brooklyn Nets",
-      "odd1": 1.1,
-      "odd2": 4,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719846,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "Atlanta Hawks",
-      "team2": "Indiana Pacers",
-      "odd1": 1.33,
-      "odd2": 2.45,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719852,
-      "status": "PREMATCH",
-      "matchStart": 1796260500,
-      "team1": "San Antonio Spurs",
-      "team2": "Toronto Raptors",
-      "odd1": 1.11,
-      "odd2": 3.9,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719842,
-      "status": "PREMATCH",
-      "matchStart": 1796264100,
-      "team1": "Phoenix Suns",
-      "team2": "Sacramento Kings",
-      "odd1": 1.17,
-      "odd2": 3.35,
-      "playerTotalPRA": []
-    },
-    {
-      "matchId": 73719844,
-      "status": "PREMATCH",
-      "matchStart": 1796269500,
-      "team1": "Los Angeles Clippers",
-      "team2": "Minnesota Timberwolves",
-      "odd1": 2.25,
-      "odd2": 1.4,
-      "playerTotalPRA": []
+      "matchStart": 1796354100,
+      "team1": "Portland Trail Blazers",
+      "team2": "Utah Jazz",
+      "odd1": 1.22,
+      "odd2": 3.8,
+      "playerTotalPRA": [
+        {
+          "player": "Deni Avdija",
+          "team": 1,
+          "line": 37.5,
+          "overOdd": 1.74,
+          "underOdd": 1.72
+        },
+        {
+          "player": "Ja Morant",
+          "team": 1,
+          "line": 27.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Donovan Clingan",
+          "team": 1,
+          "line": 25.5,
+          "overOdd": 1.66,
+          "underOdd": 1.8
+        },
+        {
+          "player": "Jrue Holiday",
+          "team": 1,
+          "line": 21.5,
+          "overOdd": 1.62,
+          "underOdd": 1.84
+        },
+        {
+          "player": "Scoot Henderson",
+          "team": 1,
+          "line": 17.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Keyonte George",
+          "team": 2,
+          "line": 30.5,
+          "overOdd": 1.7,
+          "underOdd": 1.76
+        },
+        {
+          "player": "Darryn Peterson",
+          "team": 2,
+          "line": 25.5,
+          "overOdd": 1.64,
+          "underOdd": 1.82
+        },
+        {
+          "player": "Jusuf Nurkic",
+          "team": 2,
+          "line": 23.5,
+          "overOdd": 1.62,
+          "underOdd": 1.84
+        },
+        {
+          "player": "Brice Sensabaugh",
+          "team": 2,
+          "line": 22.5,
+          "overOdd": 1.64,
+          "underOdd": 1.8
+        },
+        {
+          "player": "Ace Bailey",
+          "team": 2,
+          "line": 21.5,
+          "overOdd": 1.62,
+          "underOdd": 1.84
+        }
+      ]
     }
   ]
 }
